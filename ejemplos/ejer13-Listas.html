@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Rellena tu CV</title>
+</head>
+<body>
+    <h3>Rellena tu CV</h3>
+
+    <fieldset>
+        <legend><strong>Datos personales</strong></legend>
+
+        <p>
+            <label for="provincia">Provincia</label><br>
+            <select name="provincia" id="provincia">
+                <option value="">- selecciona -</option>
+                <option value="01">Álava</option>
+                <option value="02">Albacete</option>
+                <option value="03">Alicante</option>
+                <option value="04">Almería</option>
+                <option value="05">Ávila</option>
+                <option value="06">Badajoz</option>
+                <option value="07">Islas Baleares</option>
+                <option value="08">Barcelona</option>
+                <option value="09">Burgos</option>
+                <option value="10">Cáceres</option>
+            </select>
+        </p>
+
+        
+        <p>
+            <label for="dia">Fecha de nacimiento</label><br>
+            <input type="number" id="dia" name="dia" min="1" max="31" style="width: 50px;">
+            de
+            <select name="mes" id="mes">
+                <option value="01">Enero</option>
+                <option value="02">Febrero</option>
+                <option value="03">Marzo</option>
+                <option value="04">Abril</option>
+                <option value="05">Mayo</option>
+                <option value="06">Junio</option>
+                <option value="07">Julio</option>
+                <option value="08">Agosto</option>
+                <option value="09">Septiembre</option>
+                <option value="10">Octubre</option>
+                <option value="11">Noviembre</option>
+                <option value="12">Diciembre</option>
+            </select>
+            de
+            <input type="number" id="anio" name="anio" min="1900" max="2025" style="width: 60px;">
+        </p>
+
+        
+        <p>
+            <label for="temas">Temas de interés</label><br>
+            <select name="temas" id="temas" multiple size="5">
+                <option value="01">Administración de bases de datos</option>
+                <option value="02">Análisis y programación</option>
+                <option value="03">Arquitectura</option>
+                <option value="04">Calidad</option>
+                <option value="05">ERP, CRM, Business Intelligence</option>
+            </select>
+        </p>
+    </fieldset>
+</body>
+</html>

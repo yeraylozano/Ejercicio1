@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario</title>
+</head>
+<body>
+    
+    <form method="post">
+        <fieldset>
+            <legend>Datos</legend>
+            <label for="opcion">Elige una opcion:</label>
+             <select id="opcion" name="opcion" required>
+                <option value="">--Selecciona--</option>
+                <option value="opcion1">Opción 1</option>
+                <option value="opcion2">Opción 2</option>
+                <option value="opcion3">Opción 3</option>
+            </select>
+            <br><br>
+
+            
+            <label for="comentarios">Comentarios:</label><br>
+            <textarea id="comentarios" name="comentarios" cols="50" rows="20"></textarea>
+            <br><br>
+
+            
+            <p>Selecciona una opción:</p>
+            <input type="radio" id="radio1" name="grupo" value="1">
+            <label for="radio1">Opción A</label><br>
+
+            <input type="radio" id="radio2" name="grupo" value="2">
+            <label for="radio2">Opción B</label><br>
+
+            <input type="radio" id="radio3" name="grupo" value="3" checked>
+            <label for="radio3">Opción C (por defecto)</label><br><br>
+
+            
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Borrar">
+
+        </fieldset>
+    </form>
+</body>
+</html>
