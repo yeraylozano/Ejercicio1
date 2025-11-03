@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        td {
+            border: 1px solid black;
+            width: 60px;
+            height: 20px;
+            text-align: center;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <table style="border-collapse: collapse; border: 1px solid black;">
+        <tr>
+            <td>1</td>
+            <td>2</td>
+            <td rowspan="2" style="vertical-align: top; padding-top: 2px;">3</td>
+            <td colspan="3">4</td>
+        </tr>
+        <tr>
+            <td rowspan="4"></td>
+            <td rowspan="2"></td>
+            <td><ul>
+                <li>A</li>
+                <ul>
+                    <li>B</li>
+                    <li>C</li>
+                </ul>
+                <li>B</li>
+            </ul></td>
+            <td colspan="2" rowspan="2"></td>
+        </tr>
+        <tr>
+            <td colspan="2" rowspan="3"></td>
+        </tr>
+        <tr>
+            <td rowspan="2"></td>
+            <td></td>
+            <td rowspan="2"></td>
+        </tr>
+        <tr>
+            <td></td>
+        </tr>
+    </table>
+</body>
+</html>
