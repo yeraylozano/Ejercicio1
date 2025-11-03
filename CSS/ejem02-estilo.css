@@ -1,0 +1,14 @@
+span + span {
+    text-decoration: underline;
+}
+div + p {
+    border: 2px solid red;
+}
+
+li + li {
+    background-color: yellow;
+}
+
+div span{
+    color: blueviolet;
+}
